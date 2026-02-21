@@ -31,7 +31,7 @@ Currently open to new opportunities!
 
 - **[Tea.xyz / Tea Protocol](https://tea.xyz)** — Frontend for a Web3 platform with **1.3M+ registered users (500k MAU)**. Owned wallet/GitHub auth architecture, high-traffic data-intensive views, and delivered key milestones for public testnet launch.
 
-- **Project Midnight / Input Output Global** — Privacy-focused blockchain protocol. Forked and extended the Lace wallet, built browser extension integrations, and developed reference dApps for the Midnight devnet.
+- **[Project Midnight / Input Output Global](https://midnight.network/)** — Privacy-focused blockchain protocol. Forked and extended the Lace wallet, built browser extension integrations, and developed reference dApps for the Midnight devnet.
 
 - **Amelco UK** — Frontend framework for white-label sportsbook applications. Real-time, data-heavy UIs at scale across multiple products.
 
